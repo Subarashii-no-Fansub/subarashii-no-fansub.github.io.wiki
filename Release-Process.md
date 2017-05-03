@@ -1,4 +1,4 @@
-Voici le processus de nos _releases_:
+Voici le processus de nos _releases_ :
 
 1. Récupération de l'_ass_ et de la vidéo d'une _release_ d'un groupe anglophone et renommé (FFF, Commie, Vivid)
 1. Traduction, édition, vérification, etc (cf the [Fansub Process](https://github.com/Subarashii-no-Fansub/subarashii-no-fansub.github.io/wiki/Fansub-Process))
