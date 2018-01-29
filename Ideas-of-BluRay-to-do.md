@@ -1,0 +1,6 @@
+ - [x] Mob Psycho 100
+ - [ ] Saiki Kusuo no Ψ-nan
+ - [ ] Barakamon
+ - [ ] Yuri!! no Ice
+ - [ ] Berserk
+ - [ ] Ajin
