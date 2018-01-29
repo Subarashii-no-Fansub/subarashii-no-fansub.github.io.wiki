@@ -1,6 +1,4 @@
  - [x] Mob Psycho 100
- - [ ] Saiki Kusuo no Ψ-nan
- - [ ] Barakamon
+ - [ ] Saiki Kusuo no Ψ-nan → OCR?
+ - [ ] Barakamon → SallySubs?
  - [ ] Yuri!! no Ice
- - [ ] Berserk
- - [ ] Ajin
