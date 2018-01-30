@@ -1,4 +1,4 @@
  - [x] Mob Psycho 100
  - [ ] Saiki Kusuo no Ψ-nan → OCR?
- - [ ] Barakamon → SallySubs?
+ - [ ] Barakamon → SallySubs?, Rutracker
  - [ ] Yuri!! no Ice
