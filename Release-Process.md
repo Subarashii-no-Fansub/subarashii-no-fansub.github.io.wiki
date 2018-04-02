@@ -1,10 +1,22 @@
-Voici le processus de nos _releases_ :
+(Transcript Jap/Eng)
 
-1. Récupération de l'_ass_ et de la vidéo d'une _release_ d'un groupe anglophone et renommé (FFF, Commie, Vivid)
-1. Traduction, édition, vérification, etc (cf the [Fansub Process](https://github.com/Subarashii-no-Fansub/subarashii-no-fansub.github.io/wiki/Fansub-Process))
-1. Muxage de notre fichier .ass avec la vidéo (avec [ce script](https://github.com/Subarashii-no-Fansub/Encodage/blob/master/mkv2mkv.sh)) ; [ajout des polices](https://github.com/Subarashii-no-Fansub/Font_adding/blob/master/font_adding.sh) si besoin (et du coup re-calcul du CRC32)
-1. [Création torrent](https://github.com/Subarashii-no-Fansub/Torrent) et publication (Nyaa.si)
-1. Mise à jour du fichier magnet à l'aide de https://nutbread.github.io/t2m/
-1. Mise à jour du sync
-1. Mise à jour de l'avancement
-1. Mise à jour du site
+
+
+Here the process of our _releases_:
+
+1. Recovery of the _ass_ file and the video of an English and renamed group release (FFF, Commie, Vivid)
+1. Fansubbing process:
+   1. TL: Translation
+   1. ED: Editing
+   1. TLC: Check
+   1. AD: Adapting
+   1. ENC: Encoding (here, come from English release)
+   1. TM: Timing (here, come from English release)
+   1. TS: Typesetting
+   1. QC: Quality-Check
+1. Muxing our .ass file with the video (with [this script](https://github.com/Subarashii-no-Fansub/Encodage/blob/master/mkv2mkv.sh)); [add fonts](https://github.com/Subarashii-no-Fansub/Font_adding/blob/master/font_adding.sh) if needed (and then calculating again CRC32)
+1. [Torrent Creation](https://github.com/Subarashii-no-Fansub/Torrent) and Publication (Nyaa.si)
+1. Update the magnet file using https://nutbread.github.io/t2m/
+1. Sync.com update
+1. Update of the progress bar
+1. Update of the magnet link
